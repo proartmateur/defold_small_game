@@ -1,0 +1,4 @@
+images {
+  image: "/assets/ui/stats.png"
+}
+extrude_borders: 2

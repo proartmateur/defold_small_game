@@ -1,0 +1,13 @@
+images {
+  image: "/assets/images/ball.png"
+}
+images {
+  image: "/assets/images/ball16.png"
+}
+images {
+  image: "/assets/images/enemy32.png"
+}
+images {
+  image: "/assets/images/enemy128.png"
+}
+extrude_borders: 2
